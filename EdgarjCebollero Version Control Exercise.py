@@ -29,14 +29,14 @@ def process_purchase(requested, tickets_remaining):
 #Program for total tickets
 def main():
     total_tickets = 10
-    buyers = 0  #The accumulator
+    customers = 0  #The accumulator
 
     while total_tickets > 0:
         requested = get_ticket_request(total_tickets)
         total_tickets = process_purchase(requested, total_tickets)
-        buyers += 1  #Counting the number of buyers
+        customers += 1  #Counting the number of customers
 
-    print(f"\nAll tickets sold! Total number of buyers: {buyers}")
+    print(f"\nAll tickets sold! Total number of customers: {customers}")
 
 # Run the program
 main()
