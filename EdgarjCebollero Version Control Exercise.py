@@ -8,7 +8,7 @@
 def get_ticket_request(tickets_remaining):
     while True:
         try:
-            requested = int(input(f"\nHow many tickets would you like to purchase? (The Max is 4, {tickets_remaining} remaining): "))
+            requested = int(input(f"\nPlease insert the amount of tickets you would like to buy (The Max is 4, {tickets_remaining} remaining): "))
             if requested < 1:
                 print("You have to buy at least 1 ticket please.")
             elif requested > 4:
